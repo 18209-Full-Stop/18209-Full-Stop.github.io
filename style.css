@@ -182,7 +182,7 @@ h1{
 .top .content{
     display:flex;
     flex-direction:column;
-    margin-top: 15%;
+    margin-top: 25%;
     max-width: 620px;
     background-color:var(--fade-color);
     padding: 2em;
@@ -193,7 +193,7 @@ h1{
 .content{
     display:flex;
     flex-direction:column;
-    margin-top: 20%;
+    margin-top: 25%;
     max-width: 620px;
     background-color:var(--fade-color);
     padding: 2em;
